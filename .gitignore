@@ -1,0 +1,55 @@
+# Local Python environments and tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Sensitive and generated material
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+private-sources/
+*.pdf
+credentials/
+secrets/
+credentials.json
+token.json
+service-account*.json
+*.credentials
+*.secret
+*.secrets
+*.db
+*.npy
+*.npz
+*.pkl
+data/generated/
+data/elexon/
+reports/generated/
+outputs/
+artifacts/
+*.sqlite
+*.sqlite3
+
+# Local worker checkouts and editor state
+.worktrees/
+.vscode/
+.idea/
+.playwright-cli/
+.playwright-mcp/
+
+# Editor and assistant tooling state
+.agents/
+.claude/
+
+# Demo runs: only the committed hosted-size run is tracked
+data/demo/*
+!data/demo/default_run.pkl.gz
+
+# Local hosting configuration and notes
+deploy/

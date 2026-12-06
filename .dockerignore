@@ -1,0 +1,61 @@
+# The Dockerfile copies only what the app needs (pyproject.toml, uv.lock,
+# README.md, src/, streamlit_app.py, docs/explainers/,
+# .streamlit/config.toml and data/demo/default_run.pkl.gz). Everything else is
+# kept out of the build context.
+.git
+.gitignore
+.dockerignore
+Dockerfile
+.venv
+.worktrees
+.claude
+.agents
+.playwright-cli
+.playwright-mcp
+.vscode
+.idea
+__pycache__
+*.py[cod]
+*.egg-info
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.ipynb_checkpoints
+dist
+build
+deploy/
+
+# Private, local and generated material must never enter the image context.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.credentials
+credentials/
+secrets/
+*.pdf
+private-sources/
+private_sources/
+.streamlit/secrets.toml
+*.secret
+*.secrets
+*.db
+*.sqlite
+*.sqlite3
+*.npy
+*.npz
+*.pkl
+# data/ holds raw downloads (data/elexon/) and a locally built demo run
+# (data/demo/); the image builds its own demo run.
+data/*
+!data/demo/
+data/demo/*
+!data/demo/default_run.pkl.gz
+outputs/
+artifacts/
+reports/
+notebooks/
+tests/
